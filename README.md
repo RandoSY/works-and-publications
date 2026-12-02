@@ -4,6 +4,10 @@ This repository is the transmission layer of the Rando Young Intellectual Estate
 
 Publication is not decoration. It is part of implementation. A system that works only while its creator remembers how to use it has not yet survived.
 
+## Explore Project Atlas
+
+[Illustrated Project Atlas curriculum handbook](https://randosy.github.io/project-atlas/atlas/handbook/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
+
 ## Published tools and guides
 
 - **[ChatGPT Archive Toolkit](manuals/chatgpt-archive-browser/README.md)** — local tools for structural export census, searchable conversation reconstruction, Library integrity checking, and preservation auditing of generated/downloadable artifacts.
